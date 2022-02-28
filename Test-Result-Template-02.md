@@ -1,6 +1,6 @@
 **Result Report:** ConfigTool <br />
 **Pylon Version:** Nightly 6.3.18987<br />
-**OS:** Win11 V21H2
+**OS:** Win10 V21H2
 
 | **Test** | **Description** | **Used Camera(s)** | **Comment** | **Result**  |
 |--|--|--|--|--|
