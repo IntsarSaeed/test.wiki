@@ -14,3 +14,9 @@
 |T8| autoconf (Multiple-cameras)  | a2A3840-13gcPRO | No significant Bug | Passed 
 |T9| autoconfip (Multiple-cameras)  | a2A3840-13gcPRO | A significant Bug was found    | **FAILED**
 |T10| autoopt (Multiple-cameras)  | a2A3840-13gcPRO | No significant Bug | Passed 
+|T11| logging (Single-cameras)  | a2A3840-13gcPRO | No significant Bug | Passed 
+|T12| logging (Multiple-cameras)  | a2A3840-13gcPRO | No significant Bug | Passed 
+|T13| help (main)  | a2A3840-13gcPRO | No significant Bug | Passed 
+|T14| help (autoconf)  | a2A3840-13gcPRO | No significant Bug | Passed 
+|T15| help (autoconfip)  | a2A3840-13gcPRO | No significant Bug | Passed 
+|T16| help (autoopt)  | a2A3840-13gcPRO | No significant Bug | Passed 
