@@ -8,10 +8,9 @@
 |T2| Dry-run autoconf  | a2A3840-13gcPRO | | Passed 
 |T3| Dry-run autoconfip  | a2A3840-13gcPRO | | Passed 
 |T4| Dry-run autoopt  | a2A3840-13gcPRO | | Passed 
-
-|T5| autoconf (single-camera)  | a2A3840-13gcPRO | | Passed 
+|T5| autoconf (single-camera)  | a2A3840-13gcPRO | Jumbo Packet was not enabled| **Failed**
 |T6| autoconfip (single-camera)  | a2A3840-13gcPRO |  | Passed 
-|T7| autoopt (single-camera)  | a2A3840-13gcPRO | | Passed 
+|T7| autoopt (single-camera)  | a2A3840-13gcPRO | Jumbo Packet was not enabled | **Failed** 
 
 |T8| autoconf (Multiple-cameras)  | a2A3840-13gcPRO , a2A1920-51gmBAS , a2A1920-51gmPRO || Passed 
 |T9| autoconfip (Multiple-cameras)  | a2A3840-13gcPRO , a2A1920-51gmBAS , a2A1920-51gmPRO| | Passed
