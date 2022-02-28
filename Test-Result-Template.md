@@ -11,11 +11,11 @@
 |T5| autoconf (single-camera)  | a2A3840-13gcPRO | | Passed 
 |T6| autoconfip (single-camera)  | a2A3840-13gcPRO |  | Passed 
 |T7| autoopt (single-camera)  | a2A3840-13gcPRO | | Passed 
-|T8| autoconf (Multiple-cameras)  | a2A3840-13gcPRO  || Passed 
-|T9| autoconfip (Multiple-cameras)  | a2A3840-13gcPRO | Sets jumbo frames for **Ace** camera(s) | Passed 
-|T10| autoopt (Multiple-cameras)  | a2A3840-13gcPRO | | Passed 
+|T8| autoconf (Multiple-cameras)  | a2A3840-13gcPRO a2A1920-51gmBAS || Passed 
+|T9| autoconfip (Multiple-cameras)  | a2A3840-13gcPRO a2A1920-51gmBAS | Sets jumbo frames for **acA** camera(s) | Passed 
+|T10| autoopt (Multiple-cameras)  | a2A3840-13gcPRO a2A1920-51gmBAS | | Passed 
 |T11| logging (Single-cameras)  | a2A3840-13gcPRO | | Passed 
-|T12| logging (Multiple-cameras)  | a2A3840-13gcPRO || Passed 
+|T12| logging (Multiple-cameras)  | a2A3840-13gcPRO a2A1920-51gmBAS || Passed 
 |T13| help (main)  | a2A3840-13gcPRO | | Passed 
 |T14| help (autoconf)  | a2A3840-13gcPRO | | Passed 
 |T15| help (autoconfip)  | a2A3840-13gcPRO | | Passed 
