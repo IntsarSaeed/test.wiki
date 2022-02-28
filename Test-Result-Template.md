@@ -4,19 +4,19 @@
 
 | **Test** | **Description** | **Used Camera(s)** | **Comment** | **Result**  |
 |--|--|--|--|--|
-|T1| List | a2A3840-13gcPRO | No significant Bug | Passed 
-|T2| Dry-run autoconf  | a2A3840-13gcPRO | No significant Bug | Passed 
-|T3| Dry-run autoconfip  | a2A3840-13gcPRO | A significant Bug was found    | Passed 
-|T4| Dry-run autoopt  | a2A3840-13gcPRO | No significant Bug | Passed 
-|T5| autoconf (single-camera)  | a2A3840-13gcPRO | No significant Bug | Passed 
-|T6| autoconfip (single-camera)  | a2A3840-13gcPRO | A significant Bug was found    | Passed 
-|T7| autoopt (single-camera)  | a2A3840-13gcPRO | No significant Bug | Passed 
-|T8| autoconf (Multiple-cameras)  | a2A3840-13gcPRO | No significant Bug | Passed 
-|T9| autoconfip (Multiple-cameras)  | a2A3840-13gcPRO | A significant Bug was found    | **FAILED**
-|T10| autoopt (Multiple-cameras)  | a2A3840-13gcPRO | No significant Bug | Passed 
-|T11| logging (Single-cameras)  | a2A3840-13gcPRO | No significant Bug | Passed 
-|T12| logging (Multiple-cameras)  | a2A3840-13gcPRO | No significant Bug | Passed 
-|T13| help (main)  | a2A3840-13gcPRO | No significant Bug | Passed 
-|T14| help (autoconf)  | a2A3840-13gcPRO | No significant Bug | Passed 
-|T15| help (autoconfip)  | a2A3840-13gcPRO | No significant Bug | Passed 
-|T16| help (autoopt)  | a2A3840-13gcPRO | No significant Bug | Passed 
+|T1| List | a2A3840-13gcPRO | | Passed 
+|T2| Dry-run autoconf  | a2A3840-13gcPRO | | Passed 
+|T3| Dry-run autoconfip  | a2A3840-13gcPRO | | Passed 
+|T4| Dry-run autoopt  | a2A3840-13gcPRO | | Passed 
+|T5| autoconf (single-camera)  | a2A3840-13gcPRO | | Passed 
+|T6| autoconfip (single-camera)  | a2A3840-13gcPRO |  | Passed 
+|T7| autoopt (single-camera)  | a2A3840-13gcPRO | | Passed 
+|T8| autoconf (Multiple-cameras)  | a2A3840-13gcPRO || Passed 
+|T9| autoconfip (Multiple-cameras)  | a2A3840-13gcPRO | Also sets jumbo frames for one camera | **FAILED**
+|T10| autoopt (Multiple-cameras)  | a2A3840-13gcPRO | | Passed 
+|T11| logging (Single-cameras)  | a2A3840-13gcPRO | | Passed 
+|T12| logging (Multiple-cameras)  | a2A3840-13gcPRO || Passed 
+|T13| help (main)  | a2A3840-13gcPRO | | Passed 
+|T14| help (autoconf)  | a2A3840-13gcPRO | | Passed 
+|T15| help (autoconfip)  | a2A3840-13gcPRO | | Passed 
+|T16| help (autoopt)  | a2A3840-13gcPRO | | Passed 
