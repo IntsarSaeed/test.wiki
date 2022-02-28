@@ -20,4 +20,4 @@
 |T14| help (autoconf)  | a2A3840-13gcPRO | | Passed 
 |T15| help (autoconfip)  | a2A3840-13gcPRO | | Passed 
 |T16| help (autoopt)  | a2A3840-13gcPRO | | Passed 
-|T17| help (autoopt)  | a2A3840-13gcPRO , a2A1920-51gmBAS , a2A1920-51gmPRO | RX and TX value changed to 256 (not according to the test plan i.e. 64)| Passed 
+|T17| stream parameters  | a2A3840-13gcPRO , a2A1920-51gmBAS , a2A1920-51gmPRO | RX and TX value changed to 256 (not according to the test plan i.e. 64)| Passed 
