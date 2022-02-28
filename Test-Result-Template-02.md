@@ -11,11 +11,9 @@
 |T5| autoconf (single-camera)  | a2A3840-13gcPRO | Jumbo Packet was not enabled| **Failed**
 |T6| autoconfip (single-camera)  | a2A3840-13gcPRO |  | Passed 
 |T7| autoopt (single-camera)  | a2A3840-13gcPRO | Jumbo Packet was not enabled | **Failed** 
-
-|T8| autoconf (Multiple-cameras)  | a2A3840-13gcPRO , a2A1920-51gmBAS , a2A1920-51gmPRO || Passed 
-|T9| autoconfip (Multiple-cameras)  | a2A3840-13gcPRO , a2A1920-51gmBAS , a2A1920-51gmPRO| | Passed
-|T10| autoopt (Multiple-cameras)  | a2A3840-13gcPRO , a2A1920-51gmBAS , a2A1920-51gmPRO| | Passed 
-
+|T8| autoconf (Multiple-cameras)  | a2A3840-13gcPRO , a2A1920-51gmPRO |Jumbo Packet was not enabled | **Failed** 
+|T9| autoconfip (Multiple-cameras)  | a2A3840-13gcPRO , a2A1920-51gmPRO| | Passed
+|T10| autoopt (Multiple-cameras)  | a2A3840-13gcPRO , a2A1920-51gmPRO| Jumbo Packet was not enabled | **Failed** 
 |T11| logging (Single-cameras)  | a2A3840-13gcPRO | | Passed 
 |T12| logging (Multiple-cameras)  | a2A3840-13gcPRO , a2A1920-51gmBAS || Passed 
 |T13| help (main)  | a2A3840-13gcPRO | | Passed 
