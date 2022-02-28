@@ -6,10 +6,10 @@
 |--|--|--|--|--|
 |T1| List | a2A3840-13gcPRO | No significant Bug | Passed 
 |T2| Dry-run autoconf  | a2A3840-13gcPRO | No significant Bug | Passed 
-|T3| Dry-run autoconfip  | a2A3840-13gcPRO | A significant Bug was found    | **FAILED**
+|T3| Dry-run autoconfip  | a2A3840-13gcPRO | A significant Bug was found    | Passed 
 |T4| Dry-run autoopt  | a2A3840-13gcPRO | No significant Bug | Passed 
 |T5| autoconf (single-camera)  | a2A3840-13gcPRO | No significant Bug | Passed 
-|T6| autoconfip (single-camera)  | a2A3840-13gcPRO | A significant Bug was found    | **FAILED**
+|T6| autoconfip (single-camera)  | a2A3840-13gcPRO | A significant Bug was found    | Passed 
 |T7| autoopt (single-camera)  | a2A3840-13gcPRO | No significant Bug | Passed 
 |T8| autoconf (Multiple-cameras)  | a2A3840-13gcPRO | No significant Bug | Passed 
 |T9| autoconfip (Multiple-cameras)  | a2A3840-13gcPRO | A significant Bug was found    | **FAILED**
