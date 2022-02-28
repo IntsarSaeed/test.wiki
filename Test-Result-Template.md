@@ -4,7 +4,7 @@
 
 | **Test** | **Description** | **Used Camera(s)** | **Comment** | **Result**  |
 |--|--|--|--|--|
-|T1| List | a2A3840-13gcPRO | | Passed 
+|T1| list | a2A3840-13gcPRO | | Passed 
 |T2| Dry-run autoconf  | a2A3840-13gcPRO | | Passed 
 |T3| Dry-run autoconfip  | a2A3840-13gcPRO | | Passed 
 |T4| Dry-run autoopt  | a2A3840-13gcPRO | | Passed 
